@@ -123,6 +123,8 @@ Updated monthly. ⭐ Star the repo to get the next update.
 ## More
 
 - Free top-20 lists by role, country and city: [companies-hiring-now](https://prostyropor-star.github.io/companies-hiring-now/)
+- Top 100 AI employers: [ai-companies-hiring-now](https://github.com/prostyropor-star/ai-companies-hiring-now)
+- Top 100 cybersecurity employers: [cybersecurity-companies-hiring-now](https://github.com/prostyropor-star/cybersecurity-companies-hiring-now)
 - Remote companies page: [remote.html](https://prostyropor-star.github.io/companies-hiring-now/remote.html)
 - The full list of all 1,222 remote employers (Excel, with sample titles, locations and career links): [Remote Jobs USA](https://prostyropor.gumroad.com/l/remote-jobs-usa)
 
