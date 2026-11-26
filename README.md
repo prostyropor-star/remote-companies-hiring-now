@@ -122,6 +122,7 @@ Updated monthly. ⭐ Star the repo to get the next update.
 
 ## More
 
+- All five top-100 lists as CSV: [Kaggle dataset](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-now-top-100-by-role-nov-2026)
 - Free top-20 lists by role, country and city: [companies-hiring-now](https://prostyropor-star.github.io/companies-hiring-now/)
 - Top 100 AI employers: [ai-companies-hiring-now](https://github.com/prostyropor-star/ai-companies-hiring-now)
 - Top 100 cybersecurity employers: [cybersecurity-companies-hiring-now](https://github.com/prostyropor-star/cybersecurity-companies-hiring-now)
